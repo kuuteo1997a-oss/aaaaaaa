@@ -1,0 +1,36 @@
+# ==========================================
+# requirements.txt
+# Tệp này dùng để cài tất cả thư viện cần thiết
+# Lệnh cài: pip install -r requirements.txt
+# ==========================================
+
+# ---------- CORE ----------
+# Thư viện chính để tương tác với Telegram API
+telethon==1.35.0
+
+# Quản lý biến môi trường (file .env)
+python-dotenv==1.0.1
+
+# ---------- BROWSER AUTOMATION (STEALTH) ----------
+# UNDETECTED-PLAYWRIGHT: Bản fork của Playwright, được vá sẵn để che giấu WebDriver,
+# giúp vượt Cloudflare, DDoS-Guard, PerimeterX tốt hơn.
+# LƯU Ý: Sau khi cài, hãy chạy lệnh: playwright install (để tải trình duyệt)
+patchright>=1.40.0
+
+# ---------- OCR (Nhận diện ký tự trong ảnh) ----------
+# Đọc captcha hoặc text từ ảnh (cần cài thêm Tesseract-OCR bên ngoài)
+pytesseract==0.3.10
+
+# Xử lý ảnh
+pillow>=10.4.0
+
+# ---------- SYSTEM ----------
+# Theo dõi tài nguyên CPU, RAM để tối ưu đa luồng
+psutil>=6.0.0
+
+# ---------- OPTIONAL (TÙY CHỌN) ----------
+# Bỏ comment nếu cần gửi báo lỗi về Sentry
+# sentry-sdk>=2.0.0
+
+# Bỏ comment nếu cần chạy tác vụ theo lịch trình (ví dụ: chạy script vào giờ cố định)
+# apscheduler==3.10.4
